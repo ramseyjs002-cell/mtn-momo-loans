@@ -1,19 +1,14 @@
 # MoMo Loan Platform
 
-A responsive, independent MTN-inspired loan portal prototype using UGX and Uganda (+256) phone formatting.
-
-## Run locally
-Open `index.html` in a modern browser. No build tools or server are required.
-
-## Included pages
-- Home and illustrative loan calculator
-- Loan application (loan details, personal details, employment details)
-- Submission confirmation and sample reference ID
-- Application tracking
-- Safe verification preview (does not request PIN or OTP)
-- Local sample admin dashboard with status changes and CSV export
+A mobile-friendly, independent interface prototype using UGX and Uganda (+256) phone formatting.
 
 ## Important
-This is an independent test version and is not affiliated with or endorsed by MTN. It does not provide real loans, verify identity, access a mobile-money wallet, collect PINs or OTPs, process payments, or disburse funds. sample applications are stored only in the browser's localStorage. The admin screen is not secure and must not be used for real customer data.
+This is an independent, unofficial prototype and is not affiliated with or endorsed by MTN. It does not offer or process loans, collect wallet PINs or OTPs, take payments, or make disbursements. Applications are stored only in the current browser and are not sent to a lender. The administration page is a local preview, not a secure production system.
 
-For a production service, obtain appropriate legal and brand permissions, use a secure backend, implement privacy and security controls, and integrate only through official authorized provider channels.
+## Files
+- `index.html` — pages and forms
+- `styles.css` — responsive yellow-and-black styling
+- `app.js` — calculator, application flow, local tracking and administration
+
+## Deploy
+This is a static site. On Render, use the repository root as the publish directory and leave the build command empty.

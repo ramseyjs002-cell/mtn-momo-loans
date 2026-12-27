@@ -8,24 +8,24 @@
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="#home" aria-label="MoMo Loan sample home"><span class="brand-mark">MoMo</span><span class="brand-sub">LOAN PLATFORM</span></a>
+  <a class="brand" href="#home" aria-label="MoMo Loan Platform home"><span class="brand-mark">MoMo</span><span class="brand-sub">LOAN PLATFORM</span></a>
   <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-  <nav id="nav"><a href="#home">Home</a><a href="#apply">Apply</a><a href="#track">Track application</a><a href="#admin">sample admin</a></nav>
+  <nav id="nav"><a href="#home">Home</a><a href="#apply">Apply</a><a href="#track">Track application</a><a href="#admin">Administration</a></nav>
 </header>
 <main>
 <section id="home" class="page active">
   <div class="hero">
     <div class="hero-copy">
-      <span class="eyebrow">SIMPLE • CLEAR • test version ONLY</span>
+      <span class="eyebrow">SIMPLE • CLEAR • TRANSPARENT</span>
       <h1>Explore a MoMo-inspired loan experience.</h1>
-      <p>Try a sample loan application using Ugandan shillings and Uganda phone numbers (+256). All information stays in this browser for test version purposes.</p>
+      <p>Explore the application process using Ugandan shillings and Uganda phone numbers (+256). Information entered here stays in this browser.</p>
       <a class="btn primary" href="#apply">Apply Now</a>
       <p class="micro">No real loan offer, approval or payout is made.</p>
     </div>
     <div class="hero-card">
       <div class="card-top"><span>LOAN CALCULATOR</span><span class="dot"></span></div>
       <div class="amount" id="heroAmount">UGX 500,000</div>
-      <label for="heroSlider">Choose a sample amount</label>
+      <label for="heroSlider">Choose a loan amount</label>
       <input id="heroSlider" type="range" min="100000" max="5000000" step="50000" value="500000">
       <div class="range-labels"><span>100K</span><span>5M UGX</span></div>
       <div class="estimate"><span>Illustrative monthly estimate</span><strong id="heroMonthly">UGX 45,833</strong></div>
@@ -33,17 +33,17 @@
     </div>
   </div>
   <div class="features">
-    <article><div class="feature-icon">01</div><h3>Apply in steps</h3><p>Enter basic sample details and review them before submitting.</p></article>
-    <article><div class="feature-icon">02</div><h3>Track a reference</h3><p>Use your generated test application ID to view its status.</p></article>
-    <article><div class="feature-icon">03</div><h3>Admin preview</h3><p>See how a sample administrator can review test applications.</p></article>
+    <article><div class="feature-icon">01</div><h3>Apply in steps</h3><p>Enter the requested details and review them before submitting.</p></article>
+    <article><div class="feature-icon">02</div><h3>Track a reference</h3><p>Use your application reference to view its saved status.</p></article>
+    <article><div class="feature-icon">03</div><h3>Admin preview</h3><p>Review locally saved application records.</p></article>
   </div>
 </section>
 
 <section id="apply" class="page">
-  <div class="section-heading"><span class="eyebrow">LOAN APPLICATION • STEP 1 OF 3</span><h1>Tell us about your sample loan</h1><p>Use fictional information only.</p></div>
+  <div class="section-heading"><span class="eyebrow">LOAN APPLICATION • STEP 1 OF 3</span><h1>Tell us about your loan</h1><p>Use fictional information only. Do not enter real personal or financial details.</p></div>
   <div class="progress"><span style="width:33%"></span></div>
   <form id="loanForm" class="panel form-grid">
-    <label>Loan type<select id="loanType" required><option value="Personal sample loan">Personal sample loan</option><option value="Business sample loan">Business sample loan</option><option value="Emergency sample loan">Emergency sample loan</option></select></label>
+    <label>Loan type<select id="loanType" required><option value="Personal loan">Personal loan</option><option value="Business loan">Business loan</option><option value="Emergency loan">Emergency loan</option></select></label>
     <label>Loan amount (UGX)<input id="loanAmount" type="number" min="100000" max="5000000" step="10000" value="500000" required></label>
     <label>Repayment period<select id="term"><option value="6">6 months</option><option value="12" selected>12 months</option><option value="18">18 months</option><option value="24">24 months</option><option value="36">36 months</option></select></label>
     <label>Purpose of loan<select id="purpose"><option>Personal expenses</option><option>Small business</option><option>Education</option><option>Medical expenses</option><option>Other</option></select></label>
@@ -64,28 +64,28 @@
 </section>
 
 <section id="employment" class="page">
-  <div class="section-heading"><span class="eyebrow">LOAN APPLICATION • STEP 3 OF 3</span><h1>Employment information</h1><p>Complete the sample summary before submitting.</p></div>
+  <div class="section-heading"><span class="eyebrow">LOAN APPLICATION • STEP 3 OF 3</span><h1>Employment information</h1><p>Review the application summary before submitting.</p></div>
   <div class="progress"><span style="width:100%"></span></div>
   <form id="employmentForm" class="panel form-grid">
     <label>Employment status<select id="employmentStatus"><option>Employed</option><option>Self-employed</option><option>Student</option><option>Unemployed</option></select></label>
     <label>Annual income (UGX)<input id="income" type="number" min="0" value="12000000"></label>
     <div class="summary" id="summary"></div>
-    <div class="form-actions"><button class="btn secondary" type="button" data-go="personal">Previous</button><button class="btn primary" type="submit">Submit test application</button></div>
+    <div class="form-actions"><button class="btn secondary" type="button" data-go="personal">Previous</button><button class="btn primary" type="submit">Submit application</button></div>
   </form>
 </section>
 
 <section id="submitted" class="page">
   <div class="success panel">
-    <div class="success-icon">✓</div><span class="eyebrow">sample APPLICATION RECEIVED</span><h1>Thank you. Your sample application is saved.</h1>
-    <p>This is a locally stored test application. No lender has received it and no approval or disbursement has occurred.</p>
+    <div class="success-icon">✓</div><span class="eyebrow">APPLICATION RECEIVED</span><h1>Your application has been saved.</h1>
+    <p>This application is stored only in this browser. It has not been sent to a lender, and no approval or disbursement has occurred.</p>
     <div class="reference"><span>APPLICATION REFERENCE</span><strong id="submittedId">APP-000000</strong></div>
-    <p class="status-pill">Status: Pending sample review</p>
-    <a class="btn primary" href="#track">Track this test application</a>
+    <p class="status-pill">Status: Saved locally</p>
+    <a class="btn primary" href="#track">Track application</a>
   </div>
 </section>
 
 <section id="track" class="page">
-  <div class="section-heading"><span class="eyebrow">APPLICATION TRACKING</span><h1>Track a test application</h1><p>Enter a reference ID generated by this browser.</p></div>
+  <div class="section-heading"><span class="eyebrow">APPLICATION TRACKING</span><h1>Track your application</h1><p>Enter an application reference generated by this browser.</p></div>
   <form id="trackForm" class="panel track-form"><label>Application reference<input id="trackId" placeholder="APP-XXXXXXXX" required></label><button class="btn primary">Check status</button></form>
   <div id="trackResult" class="panel hidden"></div>
 </section>
@@ -96,11 +96,11 @@
 </section>
 
 <section id="admin" class="page">
-  <div class="section-heading"><span class="eyebrow">ADMINISTRATION</span><h1>Administration</h1><p>Applications stored in this browser only. This is not a secure production admin system.</p></div>
-  <div class="admin-tools"><span class="status-pill" id="appCount">0 test applications</span><button class="btn secondary small" id="exportBtn">Export sample CSV</button><button class="btn danger small" id="clearBtn">Clear sample data</button></div>
+  <div class="section-heading"><span class="eyebrow">ADMINISTRATION</span><h1>Administration</h1><p>Records are stored in this browser only. This page is a local preview, not a secure production administration system.</p></div>
+  <div class="admin-tools"><span class="status-pill" id="appCount">0 applications</span><button class="btn secondary small" id="exportBtn">Export applications CSV</button><button class="btn danger small" id="clearBtn">Clear saved records</button></div>
   <div id="adminList" class="admin-list"></div>
 </section>
 </main>
-<footer><strong>MoMo Loan sample</strong><p>Independent service; not affiliated with or endorsed by MTN. This site does not process real loans, wallet authentication, payments or disbursements.</p></footer>
+<footer><strong>MoMo Loan Platform</strong><p>Independent, unofficial website; not affiliated with or endorsed by MTN. This site does not offer or process loans, collect wallet PINs or OTPs, take payments, or make disbursements.</p></footer>
 <script src="app.js"></script>
 </body></html>
