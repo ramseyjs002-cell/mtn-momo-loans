@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffcc00">
+  <title>MoMo Loan Demo | Independent Demonstration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="MoMo Loan Demo home"><span class="brand-mark">MoMo</span><span class="brand-sub">LOAN DEMO</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#apply">Apply</a><a href="#track">Track application</a><a href="#admin">Demo admin</a></nav>
+</header>
+<div class="notice"><strong>Independent demo:</strong> This is not an official MTN website or lending service. No real wallet PINs, OTPs, payments or loan disbursements are processed.</div>
+<main>
+<section id="home" class="page active">
+  <div class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">SIMPLE • CLEAR • DEMONSTRATION ONLY</span>
+      <h1>Explore a MoMo-inspired loan experience.</h1>
+      <p>Try a sample loan application using Ugandan shillings and Uganda phone numbers (+256). All information stays in this browser for demonstration purposes.</p>
+      <a class="btn primary" href="#apply">Start demo application</a>
+      <p class="micro">No real loan offer, approval or payout is made.</p>
+    </div>
+    <div class="hero-card">
+      <div class="card-top"><span>DEMO LOAN ESTIMATE</span><span class="dot"></span></div>
+      <div class="amount" id="heroAmount">UGX 500,000</div>
+      <label for="heroSlider">Choose a sample amount</label>
+      <input id="heroSlider" type="range" min="100000" max="5000000" step="50000" value="500000">
+      <div class="range-labels"><span>100K</span><span>5M UGX</span></div>
+      <div class="estimate"><span>Illustrative monthly estimate</span><strong id="heroMonthly">UGX 45,833</strong></div>
+      <p class="micro">Example only: 12 months, 10% flat demo fee. Not a credit quote.</p>
+    </div>
+  </div>
+  <div class="features">
+    <article><div class="feature-icon">01</div><h3>Apply in steps</h3><p>Enter basic sample details and review them before submitting.</p></article>
+    <article><div class="feature-icon">02</div><h3>Track a reference</h3><p>Use your generated demo application ID to view its status.</p></article>
+    <article><div class="feature-icon">03</div><h3>Admin preview</h3><p>See how a sample administrator can review demo applications.</p></article>
+  </div>
+</section>
+
+<section id="apply" class="page">
+  <div class="section-heading"><span class="eyebrow">DEMO APPLICATION • STEP 1 OF 3</span><h1>Tell us about your sample loan</h1><p>Use fictional information only.</p></div>
+  <div class="progress"><span style="width:33%"></span></div>
+  <form id="loanForm" class="panel form-grid">
+    <label>Loan type<select id="loanType" required><option value="Personal demo loan">Personal demo loan</option><option value="Business demo loan">Business demo loan</option><option value="Emergency demo loan">Emergency demo loan</option></select></label>
+    <label>Loan amount (UGX)<input id="loanAmount" type="number" min="100000" max="5000000" step="10000" value="500000" required></label>
+    <label>Repayment period<select id="term"><option value="6">6 months</option><option value="12" selected>12 months</option><option value="18">18 months</option><option value="24">24 months</option><option value="36">36 months</option></select></label>
+    <label>Purpose of loan<select id="purpose"><option>Personal expenses</option><option>Small business</option><option>Education</option><option>Medical expenses</option><option>Other</option></select></label>
+    <div class="form-actions"><button class="btn primary" type="submit">Continue to personal details</button></div>
+  </form>
+</section>
+
+<section id="personal" class="page">
+  <div class="section-heading"><span class="eyebrow">DEMO APPLICATION • STEP 2 OF 3</span><h1>Personal information</h1><p>Do not use real personal or financial information.</p></div>
+  <div class="progress"><span style="width:66%"></span></div>
+  <form id="personalForm" class="panel form-grid">
+    <label>First name<input id="firstName" required maxlength="40" placeholder="e.g. Alex"></label>
+    <label>Last name<input id="lastName" required maxlength="40" placeholder="e.g. Sample"></label>
+    <label>Email address<input id="email" type="email" placeholder="alex@example.test"></label>
+    <label>Phone number <span class="muted">Uganda (+256)</span><div class="phone-input"><span>+256</span><input id="phone" inputmode="numeric" pattern="[0-9]{9}" maxlength="9" placeholder="7XXXXXXXX" required></div></label>
+    <div class="form-actions"><button class="btn secondary" type="button" data-go="apply">Previous</button><button class="btn primary" type="submit">Continue to employment</button></div>
+  </form>
+</section>
+
+<section id="employment" class="page">
+  <div class="section-heading"><span class="eyebrow">DEMO APPLICATION • STEP 3 OF 3</span><h1>Employment information</h1><p>Complete the sample summary before submitting.</p></div>
+  <div class="progress"><span style="width:100%"></span></div>
+  <form id="employmentForm" class="panel form-grid">
+    <label>Employment status<select id="employmentStatus"><option>Employed</option><option>Self-employed</option><option>Student</option><option>Unemployed</option></select></label>
+    <label>Annual income (UGX)<input id="income" type="number" min="0" value="12000000"></label>
+    <div class="summary" id="summary"></div>
+    <div class="form-actions"><button class="btn secondary" type="button" data-go="personal">Previous</button><button class="btn primary" type="submit">Submit demo application</button></div>
+  </form>
+</section>
+
+<section id="submitted" class="page">
+  <div class="success panel">
+    <div class="success-icon">✓</div><span class="eyebrow">DEMO APPLICATION RECEIVED</span><h1>Thank you. Your sample application is saved.</h1>
+    <p>This is a local demonstration only. No lender has received this application and no approval or disbursement has occurred.</p>
+    <div class="reference"><span>DEMO REFERENCE ID</span><strong id="submittedId">DEMO-000000</strong></div>
+    <p class="status-pill">Status: Pending demo review</p>
+    <a class="btn primary" href="#track">Track this demo application</a>
+  </div>
+</section>
+
+<section id="track" class="page">
+  <div class="section-heading"><span class="eyebrow">APPLICATION TRACKING</span><h1>Track a demo application</h1><p>Enter a reference ID generated by this browser.</p></div>
+  <form id="trackForm" class="panel track-form"><label>Demo reference ID<input id="trackId" placeholder="DEMO-XXXXXXXX" required></label><button class="btn primary">Check status</button></form>
+  <div id="trackResult" class="panel hidden"></div>
+</section>
+
+<section id="demo-verify" class="page">
+  <div class="section-heading"><span class="eyebrow">SAFE INTERFACE PREVIEW</span><h1>Verification screen preview</h1><p>This screen demonstrates the appearance of a verification step without requesting any secret credentials.</p></div>
+  <div class="panel verify-box"><div class="lock">✓</div><h2>Demo verification complete</h2><p>In a real service, authentication must happen only through the provider's official, secure channel. This demo never asks for or stores a wallet PIN or OTP.</p><button class="btn primary" data-go="track">Continue to tracking</button></div>
+</section>
+
+<section id="admin" class="page">
+  <div class="section-heading"><span class="eyebrow">LOCAL PREVIEW</span><h1>Demo administration</h1><p>Applications stored in this browser only. This is not a secure production admin system.</p></div>
+  <div class="admin-tools"><span class="status-pill" id="appCount">0 demo applications</span><button class="btn secondary small" id="exportBtn">Export demo CSV</button><button class="btn danger small" id="clearBtn">Clear demo data</button></div>
+  <div id="adminList" class="admin-list"></div>
+</section>
+</main>
+<footer><strong>MoMo Loan Demo</strong><p>Independent design prototype. Not affiliated with, endorsed by, or operated by MTN. No real loans, wallet authentication, payments or disbursements.</p></footer>
+<script src="app.js"></script>
+</body></html>
